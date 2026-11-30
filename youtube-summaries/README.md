@@ -3,10 +3,24 @@
 채널 [AI Engineer](https://www.youtube.com/@aiDotEngineer) 의 새 영상을 Gemini 로 자동 요약한 모음입니다.
 생성: `backend/scripts/youtube-summarize.mjs` (GitHub Actions `youtube-summary` 크론).
 
-총 **514개**.
+총 **528개**.
 
 | 발행일 | 제목 |
 |---|---|
+| 2026-11-29 | [The True Cost of AI Coding — Scott Tolinski, Syntax](2026-11-29-6zJIyE-Wy_8.md) |
+| 2026-11-29 | [Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley](2026-11-29-438fSpJ-FjE.md) |
+| 2026-11-28 | [Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo](2026-11-28-DQwcuXgAIA0.md) |
+| 2026-11-28 | [Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday](2026-11-28-5hhlNHRVxB4.md) |
+| 2026-11-27 | [Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean](2026-11-27-K5_ST-kMrvY.md) |
+| 2026-11-27 | [Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare](2026-11-27-cYcYfM9Mvwo.md) |
+| 2026-11-26 | [Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI](2026-11-26-bFcob2p6u3A.md) |
+| 2026-11-26 | [Stop Building Software Factories — Justin McCarthy, Diffusion](2026-11-26-1S4hx3wgvBE.md) |
+| 2026-11-25 | [How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp](2026-11-25-Xyb1Bn_L2U4.md) |
+| 2026-11-25 | [1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic](2026-11-25-wrfbI5eyLAI.md) |
+| 2026-11-24 | [How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic](2026-11-24-TvsF67C2F54.md) |
+| 2026-11-24 | [Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town](2026-11-24-SRhXgeNluIk.md) |
+| 2026-11-23 | [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](2026-11-23--NFMsM2y0Vk.md) |
+| 2026-11-22 | [Build the Workshop Before the Software Factory — Armin Ronacher, Earendil](2026-11-22-JNexz3Tbiu8.md) |
 | 2026-11-14 | [All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](2026-11-14-O_zcc6Xl12g.md) |
 | 2026-11-12 | [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](2026-11-12-vlfCjWuv4es.md) |
 | 2026-11-12 | [Stop Shipping LLM Settings That Only Win on Paper - Rohan Pandey & Balaji Varadarajan, DigitalOcean](2026-11-12-cWrYEBlWpcY.md) |
