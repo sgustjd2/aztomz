@@ -24,7 +24,7 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { ask, MODEL } from './lib/llm.mjs';
+import { ask, MODEL } from './lib/gemini.mjs';
 import { env } from './lib/env.mjs';
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');

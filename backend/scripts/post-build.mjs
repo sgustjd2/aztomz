@@ -17,7 +17,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { ask, MODEL } from './lib/llm.mjs';
+import { ask, MODEL } from './lib/gemini.mjs';
 import { verifySongs, discoverSongs, attachComments } from './lib/youtube.mjs';
 import { gatherSources } from './lib/websearch.mjs';
 

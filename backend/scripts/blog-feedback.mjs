@@ -16,7 +16,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { ask, MODEL } from './lib/llm.mjs';
+import { ask, MODEL } from './lib/gemini.mjs';
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const fbDir = join(repoRoot, 'backend', 'blog', 'feedback');
