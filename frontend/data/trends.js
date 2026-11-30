@@ -5779,12 +5779,12 @@ window.HANGEUT_DATA = {
       "cat": "노래·챌린지",
       "coverCat": "cat-trend",
       "collectedAt": "2026-07-03",
-      "analyzedAt": "2026-08-16",
-      "buzz": "화제성 높음",
-      "stage": "안정화",
-      "stageMsg": "꾸준히 사랑받는 스테디셀러",
-      "label": "지금 써도 됨",
-      "labelCls": "good",
+      "analyzedAt": "2026-11-30",
+      "buzz": "화제성 하락",
+      "stage": "피크 → 하락",
+      "stageMsg": "11월 초 이후 새 참여 영상이 뜸해짐",
+      "label": "이제는 늦은 느낌",
+      "labelCls": "mid",
       "title": "윤정아 왜요쌤 챌린지",
       "def": "개그우먼 정이랑의 유튜브 콩트 캐릭터에서 영감을 받은 초등학생들의 모방 영상에서 비롯된 코믹한 말투와 표정을 따라하는 챌린지",
       "excerpt": "힘이 쭉 빠진 목소리에 살랑거리는 춤까지 더해져 묘하게 중독성 있는 매력이 특징이에요. 2026년 상반기를 휩쓴 '윤정아 챌린지'는 누구나 쉽게 참여할 수 있는 상황극 밈으로, 지금도 친구, 가족과 함께 즐기기 좋은 스테디셀러입니다.",
@@ -5815,6 +5815,10 @@ window.HANGEUT_DATA = {
         [
           "oflouis.dev (상반기 밈 정리)",
           "https://oflouis.dev/trends/trending-memes-2026-h1/"
+        ],
+        [
+          "왜요쌤 유튜브 채널(2026-11-08)",
+          "https://youtu.be/690WbFkTU7k"
         ]
       ],
       "tags": [
