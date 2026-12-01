@@ -1407,7 +1407,7 @@
       "cat": "신조어",
       "coverCat": "cat-slang",
       "collectedAt": "2026-06-06",
-      "analyzedAt": "2026-08-16",
+      "analyzedAt": "2026-12-01",
       "buzz": "화제성 높음",
       "label": "지금 써도 됨",
       "labelCls": "good",
@@ -1440,8 +1440,8 @@
       "def": "짜증·당황한 순간에 리듬감 있게 내뱉는 말. 유래는 확정되지 않았고, 화가 이름과 관련 있다는 설도 있음",
       "excerpt": "틱톡 챌린지 배경음악 가사 ‘샤-샤-샤갈은 기분 나쁠 때, 야-야-야르는 기분 좋을 때’를 타고 퍼진 감탄사. ‘샤-샤-샤갈’ 리듬이 포인트다. 화가 마르크 샤갈과 관련 있다는 설도 있지만 동음이의어일 뿐이라는 반박도 있어 확정된 유래는 아니다. 짜증·당황 같은 순간에 던지는 부정적 뉘앙스로 쓰는 용례가 많아, ‘신난다’는 긍정으로 오해하기 쉬우니 맥락 주의.",
       "pureKorean": "에휴 / 아이고",
-      "stage": "상승",
-      "stageMsg": "뜻이 헷갈리는 단어 — 맥락 주의",
+      "stage": "안정화",
+      "stageMsg": "최근에도 신조어 모음에 등장하지만 새 확산은 제한적",
       "src": [
         [
           "샤갈 뜻·유래(+야르)(삶의지혜)",
@@ -1450,6 +1450,10 @@
         [
           "샤갈 뜻과 유래 총정리(레윈)",
           "https://redwinters.com/%EC%8B%A0%EC%A1%B0%EC%96%B4-%EC%83%A4%EA%B0%88-%EB%9C%BB%EA%B3%BC-%EC%9C%A0%EB%9E%98-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EB%B0%88%EC%9D%98-%EC%8B%9C%EC%9E%91%EB%B6%80%ED%84%B0-%EC%96%B4%EC%9B%90%EA%B9%8C/"
+        ],
+        [
+          "스포츠조선(2026-11-25)",
+          "https://www.sportschosun.com/entertainment/2026-11-25/202611250100151190013996"
         ]
       ],
       "example": "버스 눈앞에서 놓쳤어… 아 진짜 샤갈.",
@@ -1747,10 +1751,10 @@
       "cat": "신조어",
       "coverCat": "cat-slang",
       "collectedAt": "2026-06-06",
-      "analyzedAt": "2026-08-16",
+      "analyzedAt": "2026-12-01",
       "buzz": "화제성 높음",
-      "stage": "상승",
-      "stageMsg": "2026 상반기 화제",
+      "stage": "안정화",
+      "stageMsg": "소규모 놀이 언급은 이어지지만 새 열풍은 확인되지 않음",
       "label": "지금 써도 됨",
       "labelCls": "good",
       "title": "경도",
@@ -1783,6 +1787,10 @@
         [
           "나스미디어 블로그",
           "https://blog.nasmedia.co.kr/entry/2602-lifestyletrend-DO"
+        ],
+        [
+          "디시인사이드(2026-11-20)",
+          "https://gall.dcinside.com/board/view/?id=roblox&no=114837"
         ]
       ],
       "tags": [
@@ -3533,12 +3541,12 @@
       "cat": "AI 프롬프트",
       "coverCat": "cat-ai",
       "collectedAt": "2026-06-14",
-      "analyzedAt": "2026-08-16",
-      "buzz": "AI 미니어처 연출 화제",
-      "stage": "상승",
-      "stageMsg": "유튜브 튜토리얼로 화제 모은 AI 미니어처 연출",
-      "label": "지금 써도 됨",
-      "labelCls": "good",
+      "analyzedAt": "2026-12-01",
+      "buzz": "화제성 하락",
+      "stage": "안정화 → 끝물",
+      "stageMsg": "여름 영상 이후 최근 새 활용 신호가 드뭅니다",
+      "label": "이제는 늦은 느낌",
+      "labelCls": "mid",
       "title": "내 방을 작고 소중하게, 미니어처 디오라마",
       "def": "일상 공간을 한 손 크기의 정교한 모형처럼 만드는 프롬프트",
       "excerpt": "현실 공간을 동화 속 한 장면처럼! 요즘 유튜브에서 AI로 내 방을 미니어처처럼 연출하는 영상 제작법이 화제입니다.",
@@ -3565,6 +3573,10 @@
         [
           "DDP 디자인닥터",
           "https://youtu.be/tnMF5pQvbwo"
+        ],
+        [
+          "월천 알고리즘 - YouTube(2026-09-28)",
+          "https://youtu.be/PU9LvZvykvo"
         ]
       ],
       "tags": [
