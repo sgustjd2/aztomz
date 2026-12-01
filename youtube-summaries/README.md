@@ -3,10 +3,12 @@
 채널 [AI Engineer](https://www.youtube.com/@aiDotEngineer) 의 새 영상을 Gemini 로 자동 요약한 모음입니다.
 생성: `backend/scripts/youtube-summarize.mjs` (GitHub Actions `youtube-summary` 크론).
 
-총 **528개**.
+총 **540개**.
 
 | 발행일 | 제목 |
 |---|---|
+| 2026-11-30 | [Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix](2026-11-30-CPFzXqnxIfk.md) |
+| 2026-11-30 | [Proactive Agent Engineering — Sydney Runkle, LangChain](2026-11-30-cjiIvQqN5eI.md) |
 | 2026-11-29 | [The True Cost of AI Coding — Scott Tolinski, Syntax](2026-11-29-6zJIyE-Wy_8.md) |
 | 2026-11-29 | [Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley](2026-11-29-438fSpJ-FjE.md) |
 | 2026-11-28 | [Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo](2026-11-28-DQwcuXgAIA0.md) |
@@ -21,6 +23,16 @@
 | 2026-11-24 | [Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town](2026-11-24-SRhXgeNluIk.md) |
 | 2026-11-23 | [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](2026-11-23--NFMsM2y0Vk.md) |
 | 2026-11-22 | [Build the Workshop Before the Software Factory — Armin Ronacher, Earendil](2026-11-22-JNexz3Tbiu8.md) |
+| 2026-11-20 | [How to build an agent that builds the culture — Zach Bruggeman, Ramp](2026-11-20-MDI81OaZAD4.md) |
+| 2026-11-20 | [Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp](2026-11-20-0LeT996Hz3E.md) |
+| 2026-11-19 | [The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent](2026-11-19-xRJMiaUoD_8.md) |
+| 2026-11-19 | [What it takes to set intelligence free — Fabian Hedin, CTO, Lovable](2026-11-19-pZWPq_ZAmM4.md) |
+| 2026-11-18 | [40x More Merged PRs With 2.7x the Engineers — Walden Yan, CPO, Cognition](2026-11-18-U92J5mCDLMc.md) |
+| 2026-11-18 | [Post-Training Gemini 4 for Real Engineering Work — Melvin Johnson, Google DeepMind](2026-11-18-fTHByDwTxGM.md) |
+| 2026-11-17 | [New Ways of Working with Codex — Dominik Kundel & Charlie Guo, OpenAI](2026-11-17-IPh9YsWvDQk.md) |
+| 2026-11-17 | [2026 in LLMs — Simon Willison](2026-11-17-9RKrSF9d2SE.md) |
+| 2026-11-16 | [How I cloned Adobe with AI — Brandon Thomas, ArtCraft](2026-11-16-UCL4K36SHp0.md) |
+| 2026-11-15 | [\"Where is all the automation?\" — Diogo Almeida, TypeSafe AI](2026-11-15-Cyt3LU8TyNc.md) |
 | 2026-11-14 | [All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](2026-11-14-O_zcc6Xl12g.md) |
 | 2026-11-12 | [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](2026-11-12-vlfCjWuv4es.md) |
 | 2026-11-12 | [Stop Shipping LLM Settings That Only Win on Paper - Rohan Pandey & Balaji Varadarajan, DigitalOcean](2026-11-12-cWrYEBlWpcY.md) |
