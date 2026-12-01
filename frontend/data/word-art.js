@@ -23,6 +23,7 @@ window.HANGEUT_WORD_ART = [
  "chaek-eop-kwae",
  "chaepohagesseo-meme-2026",
  "chagall-slang",
+ "chu-chu-chu-meme",
  "clanker",
  "clown-meme-2026",
  "cutter-toe",
