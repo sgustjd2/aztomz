@@ -37864,6 +37864,114 @@ window.HANGEUT_DATA = {
       "images": [
         "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FxYbEE%2FdJMcacyA3JC%2FAAAAAAAAAAAAAAAAAAAAAJ0Y6oeqb9vlTAN3kABlQrc41uBpk_HBUVGAWVDTuxUG%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DkNergZkD4%252B9E4E3gkqjgsVi4qSU%253D"
       ]
+    },
+    {
+      "id": "bonjuk-dongji-choco-cake",
+      "type": "신뢰분석",
+      "cat": "디저트",
+      "coverCat": "cat-dessert",
+      "collectedAt": "2026-12-02",
+      "analyzedAt": "2026-12-02",
+      "buzz": "화제성 중간",
+      "ad": 25,
+      "trust": 30,
+      "sat": "mix",
+      "satTxt": "초코크림은 괜찮다는 반응이 있는 반면, 토핑 식감은 아쉽다는 한 이용자 후기도 확인돼요.",
+      "reasons": {
+        "ad": [
+          "확인한 소개·후기 본문에서 협찬 고지나 동일 문구 반복은 확인되지 않았지만 표본이 적어 낮은 쪽으로 추정했어요."
+        ],
+        "trust": [
+          "브런치의 제품 설명과 디시인사이드 이용자 후기 1건은 읽히지만, 소비자 후기 표본이 매우 적어요."
+        ],
+        "sat": "디시인사이드 후기에서 초코크림 맛은 괜찮다는 평가와 동그란 토핑의 눅눅한 식감에 대한 아쉬움이 함께 나왔어요."
+      },
+      "label": "표본이 적어 판단 유보",
+      "labelCls": "mid",
+      "title": "본죽 동지 품은 초코케이크, 팥죽 용기에 담긴 반전 디저트",
+      "excerpt": "GS25와 본죽이 동지 시즌을 겨냥해 팥죽 용기에 초코케이크를 담은 제품을 선보였어요. 재미있는 포장과 실제 맛 평가는 나눠서 볼 필요가 있어요.",
+      "pull": "",
+      "verdict": "팥죽처럼 보이는 용기를 열면 초코케이크가 나오는 시즌 제품이에요. 소개 글과 이용자 후기 한 건은 확인되지만, 이 표본만으로 넓은 유행이나 만족도를 단정하긴 어려워요.",
+      "recs": [
+        [
+          "반전 패키지가 궁금하다면",
+          "◎",
+          1
+        ],
+        [
+          "맛 후기를 충분히 비교하고 싶다면",
+          "○",
+          1
+        ],
+        [
+          "모두에게 검증된 인기 상품을 찾는다면",
+          "✕",
+          0
+        ]
+      ],
+      "src": [
+        [
+          "브런치(본죽 동지 품은 초코케이크 제품 소개)",
+          "https://brunch.co.kr/@dalbitbrand/132"
+        ],
+        [
+          "디시인사이드 편의점갤러리 후기",
+          "https://gall.dcinside.com/board/view/?id=cs_new1&no=9329647"
+        ]
+      ],
+      "tags": [
+        "디저트",
+        "편의점",
+        "본죽",
+        "초코케이크",
+        "동지"
+      ],
+      "article": [
+        [
+          "h",
+          "팥죽 용기 안에 초코케이크가 들어 있다고?"
+        ],
+        [
+          "p",
+          "GS25와 본죽이 선보인 ‘동지 품은 초코케이크’는 본죽의 실제 죽 용기에 케이크를 담은 제품이에요. 겉모습은 팥죽을 떠올리게 하지만, 뚜껑을 열면 초코케이크가 나온다는 반전이 핵심이에요."
+        ],
+        [
+          "h",
+          "맛보다 먼저 눈에 띄는 건 포장"
+        ],
+        [
+          "p",
+          "브런치 제품 소개는 이 상품을 맛뿐 아니라 발견하고 열어보는 과정까지 재미로 설계한 사례로 설명해요. 가격은 3,900원으로 소개됐지만, 이건 해당 글에 적힌 기준이므로 구매 전 매장에서 다시 확인하는 편이 좋아요."
+        ],
+        [
+          "q",
+          "재미있는 패키지와 넓은 소비자 만족도는 서로 다른 이야기예요."
+        ],
+        [
+          "h",
+          "후기는 아직 조심스럽게 읽기"
+        ],
+        [
+          "p",
+          "디시인사이드 편의점 갤러리의 이용자 후기 한 건은 초코크림 맛은 괜찮다고 하면서, 위 토핑의 말랑하고 눅눅한 식감은 아쉽다고 적었어요. 후기 수가 적어 전체 반응으로 일반화할 수는 없고, 협찬이나 후기 품앗이를 확정할 근거도 확인되지 않았어요."
+        ],
+        [
+          "h",
+          "한끗 정리"
+        ],
+        [
+          "ul",
+          [
+            "팥죽처럼 보이는 포장과 초코케이크의 대비가 궁금한 사람에게는 재미 요소가 있어요.",
+            "맛 평가는 현재 확인된 후기가 적으니 개인 취향에 따라 달라질 수 있어요.",
+            "12월 현재 인기는 확인되지 않았고, 판매 여부와 가격은 가까운 GS25에서 확인하세요."
+          ]
+        ]
+      ],
+      "images": [
+        "https://img1.kakaocdn.net/thumb/R1280x0.fpng/?fname=http://t1.kakaocdn.net/brunch/service/user/iyrb/image/LqinzAg4UQ4YoAq8rrIjW3TftDw.png",
+        "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767c845409b052038050c603ac62327aa7e26bfb759f75b850e6e66c27908999a629c72973d47f71dda243cc917037641b70bfc0da"
+      ]
     }
   ]
 };
