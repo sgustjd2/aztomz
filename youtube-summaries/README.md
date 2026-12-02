@@ -3,10 +3,13 @@
 채널 [AI Engineer](https://www.youtube.com/@aiDotEngineer) 의 새 영상을 Gemini 로 자동 요약한 모음입니다.
 생성: `backend/scripts/youtube-summarize.mjs` (GitHub Actions `youtube-summary` 크론).
 
-총 **540개**.
+총 **544개**.
 
 | 발행일 | 제목 |
 |---|---|
+| 2026-12-02 | [Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath](2026-12-02-L7hEflQAQeg.md) |
+| 2026-12-01 | [Building World-Class GTM into an Agent — Mihail Eric, Monaco](2026-12-01-TI9MiZJnFSg.md) |
+| 2026-12-01 | [The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran](2026-12-01-sMkeP2FQWbc.md) |
 | 2026-11-30 | [Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix](2026-11-30-CPFzXqnxIfk.md) |
 | 2026-11-30 | [Proactive Agent Engineering — Sydney Runkle, LangChain](2026-11-30-cjiIvQqN5eI.md) |
 | 2026-11-29 | [The True Cost of AI Coding — Scott Tolinski, Syntax](2026-11-29-6zJIyE-Wy_8.md) |
@@ -23,6 +26,7 @@
 | 2026-11-24 | [Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town](2026-11-24-SRhXgeNluIk.md) |
 | 2026-11-23 | [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](2026-11-23--NFMsM2y0Vk.md) |
 | 2026-11-22 | [Build the Workshop Before the Software Factory — Armin Ronacher, Earendil](2026-11-22-JNexz3Tbiu8.md) |
+| 2026-11-21 | [What Runs Where? Local AI in Production — Ahmad Osman, Osmantic](2026-11-21-GKSQYbELDzw.md) |
 | 2026-11-20 | [How to build an agent that builds the culture — Zach Bruggeman, Ramp](2026-11-20-MDI81OaZAD4.md) |
 | 2026-11-20 | [Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp](2026-11-20-0LeT996Hz3E.md) |
 | 2026-11-19 | [The Sweet Side of the Bitter Lesson — Thariq Shihipar, Independent](2026-11-19-xRJMiaUoD_8.md) |
