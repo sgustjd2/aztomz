@@ -5980,12 +5980,12 @@ window.HANGEUT_DATA = {
       "cat": "패션",
       "coverCat": "cat-fashion",
       "collectedAt": "2026-07-04",
-      "analyzedAt": "2026-08-16",
-      "buzz": "화제성 높음",
-      "stage": "피크",
-      "stageMsg": "장마철 필수템에서 데일리 슈즈로",
-      "label": "하나쯤 장만해도 좋음",
-      "labelCls": "good",
+      "analyzedAt": "2026-12-02",
+      "buzz": "화제성 하락",
+      "stage": "피크 → 하락",
+      "stageMsg": "장마철 정점 이후 계절 관심이 낮아짐",
+      "label": "이제는 늦은 느낌",
+      "labelCls": "mid",
       "title": "더 가볍고 경쾌하게, 미들 기장 레인부츠",
       "def": "기존의 긴 장화보다 길이가 짧아 활동성과 스타일링이 용이한 레인부츠",
       "excerpt": "변덕스러운 여름 날씨와 긴 장마 예보에 '미들 기장 레인부츠'가 2026년 여름 필수 아이템으로 급부상했습니다. 답답하고 무거웠던 롱 레인부츠의 단점을 보완하고, 어떤 옷에나 잘 어울리는 디자인으로 비 오는 날뿐만 아니라 평상시에도 신기 좋은 '데일리 슈즈'로 진화했습니다.",
@@ -6012,6 +6012,10 @@ window.HANGEUT_DATA = {
         [
           "한경비즈니스",
           "https://www.hanyangeconomy.com/news/articleView.html?idxno=9297"
+        ],
+        [
+          "재경일보(2026-11-08)",
+          "https://news.jkn.co.kr/post/1078074"
         ]
       ],
       "tags": [
@@ -6976,6 +6980,10 @@ window.HANGEUT_DATA = {
         [
           "위키백과",
           "https://ko.wikipedia.org/wiki/디지털_유목민"
+        ],
+        [
+          "인사이드비나(2026-11-25)",
+          "https://www.insidevina.com/news/articleView.html?idxno=44584"
         ]
       ],
       "tags": [
@@ -7015,7 +7023,7 @@ window.HANGEUT_DATA = {
       ],
       "coverCat": "cat-slang",
       "collectedAt": "2026-07-10",
-      "analyzedAt": "2026-08-16",
+      "analyzedAt": "2026-12-02",
       "recs": [
         [
           "뜻·맥락 알고 쓰기",
@@ -7036,7 +7044,7 @@ window.HANGEUT_DATA = {
       "labelCls": "good",
       "buzz": "화제성 상승",
       "pull": "",
-      "stageMsg": "이제는 누구나 아는 보편 용어"
+      "stageMsg": "업무·비자 맥락에서 계속 쓰이는 용어"
     },
     {
       "id": "ballpark-food-2026",
@@ -7044,10 +7052,10 @@ window.HANGEUT_DATA = {
       "cat": "맛집",
       "coverCat": "cat-food",
       "collectedAt": "2026-07-10",
-      "analyzedAt": "2026-08-16",
+      "analyzedAt": "2026-12-02",
       "buzz": "화제성 높음",
-      "stage": "상승",
-      "stageMsg": "프로야구 관중 증가와 함께 SNS 인증 문화로 확산 중",
+      "stage": "안정화",
+      "stageMsg": "시즌마다 이어지는 야구장 먹거리 문화",
       "label": "지금 알아두면 좋음",
       "labelCls": "good",
       "title": "야구장 직관 필수 코스, '야푸(야구장 푸드)'",
@@ -7080,6 +7088,10 @@ window.HANGEUT_DATA = {
         [
           "머니투데이",
           "https://www.mt.co.kr/living/2026/05/23/2026052210525842123"
+        ],
+        [
+          "파이낸셜뉴스(2026-11-10)",
+          "https://www.fnnews.com/news/202611101443172319"
         ]
       ],
       "shops": [
