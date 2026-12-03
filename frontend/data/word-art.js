@@ -63,6 +63,7 @@ window.HANGEUT_WORD_ART = [
  "maknagwi-slang",
  "maxxing-word-of-year-2026",
  "mbtichan",
+ "mogging-slang-2026",
  "mothae-solo",
  "nanrijabeth",
  "nerd-nam",
