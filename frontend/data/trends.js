@@ -11565,7 +11565,7 @@ window.HANGEUT_DATA = {
       "cat": "디저트",
       "coverCat": "cat-dessert",
       "collectedAt": "2026-08-17",
-      "analyzedAt": "2026-10-30",
+      "analyzedAt": "2026-12-03",
       "buzz": "화제성 높음(2026-09 언론 르포·기사로 부평시장 줄 확인)",
       "ad": 25,
       "trust": 50,
