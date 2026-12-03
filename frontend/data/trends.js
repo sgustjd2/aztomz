@@ -2215,12 +2215,12 @@ window.HANGEUT_DATA = {
       "cat": "신조어",
       "coverCat": "cat-slang",
       "collectedAt": "2026-06-06",
-      "analyzedAt": "2026-08-16",
-      "buzz": "화제성 높음",
-      "stage": "상승",
-      "stageMsg": "2026 상반기 화제",
-      "label": "지금 써도 됨",
-      "labelCls": "good",
+      "analyzedAt": "2026-12-03",
+      "buzz": "화제성 하락",
+      "stage": "하락 (한물감)",
+      "stageMsg": "2025년 보도 이후 새 확산 근거가 드묾",
+      "label": "이제는 늦은 느낌",
+      "labelCls": "mid",
       "title": "클랭커",
       "def": "AI 챗봇이나 기계를 ‘멍청하다’고 비꼬며 부르는 호칭",
       "excerpt": "원래 스타워즈에서 로봇을 낮춰 부르던 말인데, AI에 대한 답답함을 표현하는 슬랭으로 재정의됐다. AI가 엉뚱한 답을 내놓을 때 던진다.",
@@ -2247,6 +2247,10 @@ window.HANGEUT_DATA = {
         [
           "하퍼스 바자 코리아",
           "https://www.harpersbazaar.co.kr/article/1892657"
+        ],
+        [
+          "조선비즈(2025-09-03)",
+          "https://cbiz.chosun.com/svc/bulletin/bulletin_art.html?contid=2025090302739"
         ]
       ],
       "tags": [
@@ -4033,10 +4037,10 @@ window.HANGEUT_DATA = {
       "cat": "디저트",
       "coverCat": "cat-dessert",
       "collectedAt": "2026-06-15",
-      "analyzedAt": "2026-08-16",
+      "analyzedAt": "2026-12-03",
       "buzz": "화제성 높음",
-      "stage": "피크",
-      "stageMsg": "성수동을 점령한 초록빛 고소함",
+      "stage": "안정화",
+      "stageMsg": "정점은 지났지만 피스타치오 메뉴는 이어짐",
       "label": "지금 써도 됨",
       "labelCls": "good",
       "title": "성수동 피스타치오 성지 순례",
@@ -4073,6 +4077,10 @@ window.HANGEUT_DATA = {
         [
           "성수 디저트 핫플 유튜브",
           "https://youtu.be/O5wKRLMnlZ8"
+        ],
+        [
+          "네이버 블로그 후기(2026-11-20)",
+          "https://m.blog.naver.com/jammyrain/224484574242"
         ]
       ],
       "tags": [
@@ -7251,12 +7259,12 @@ window.HANGEUT_DATA = {
       "cat": "패션",
       "coverCat": "cat-fashion",
       "collectedAt": "2026-07-11",
-      "analyzedAt": "2026-08-16",
-      "buzz": "화제성 상승",
-      "stage": "상승",
-      "stageMsg": "마니아층에서 대중으로 확산 중",
-      "label": "지금 도전해도 됨",
-      "labelCls": "good",
+      "analyzedAt": "2026-12-03",
+      "buzz": "화제성 하락",
+      "stage": "하락 (한물감)",
+      "stageMsg": "여름철 화제 이후 최근 언급이 뜸함",
+      "label": "이제는 늦은 느낌",
+      "labelCls": "mid",
       "title": "어색함은 옛말, 쪼리에 양말",
       "excerpt": "과거 '아재 패션'으로 불리던 쪼리+양말 조합이 2026년 여름, 가장 힙한 스타일링으로 돌아왔습니다. 편안함은 물론, 개성까지 표현할 수 있어 패션 피플들의 사랑을 받고 있습니다.",
       "verdict": "한때 어색함의 대명사였던 '쪼리에 양말' 조합이 스트리트와 런웨이를 넘나들며 가장 트렌디한 스타일로 자리 잡았습니다. 더 이상 패션 테러가 아닌, 꾸민 듯 안 꾸민 듯 자연스러운 '꾸안꾸' 스타일의 정석으로, 편안함과 스타일을 동시에 추구하는 이들에게 특히 인기입니다.",
@@ -7281,6 +7289,10 @@ window.HANGEUT_DATA = {
         [
           "뷰티와 라이프",
           "https://beautynpeople.com/2026-summer-flip-flop-socks-trend/"
+        ],
+        [
+          "엘르(2026-07-03)",
+          "https://www.elle.co.kr/article/1905623"
         ]
       ],
       "tags": [
