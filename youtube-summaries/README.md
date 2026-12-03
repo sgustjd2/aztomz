@@ -3,10 +3,14 @@
 채널 [AI Engineer](https://www.youtube.com/@aiDotEngineer) 의 새 영상을 Gemini 로 자동 요약한 모음입니다.
 생성: `backend/scripts/youtube-summarize.mjs` (GitHub Actions `youtube-summary` 크론).
 
-총 **544개**.
+총 **548개**.
 
 | 발행일 | 제목 |
 |---|---|
+| 2026-12-03 | [Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM](2026-12-03-hUCn9ZnXujQ.md) |
+| 2026-12-03 | [From Filesystems to Databases — Joe Zein, Soal Labs](2026-12-03-EQHbmhPT4oY.md) |
+| 2026-12-03 | [What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs](2026-12-03-5cLSqc4i3WY.md) |
+| 2026-12-02 | [Closing the Agentic Loop — Kent C. Dodds](2026-12-02-Zo4hSRXD1Ww.md) |
 | 2026-12-02 | [Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath](2026-12-02-L7hEflQAQeg.md) |
 | 2026-12-01 | [Building World-Class GTM into an Agent — Mihail Eric, Monaco](2026-12-01-TI9MiZJnFSg.md) |
 | 2026-12-01 | [The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran](2026-12-01-sMkeP2FQWbc.md) |
