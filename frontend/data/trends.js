@@ -2866,10 +2866,10 @@ window.HANGEUT_DATA = {
       "cat": "신조어",
       "coverCat": "cat-trend",
       "collectedAt": "2026-06-11",
-      "analyzedAt": "2026-08-16",
+      "analyzedAt": "2026-12-04",
       "buzz": "화제성 매우 높음",
-      "stage": "피크",
-      "stageMsg": "전 세계 틱톡·쇼츠 점령 중",
+      "stage": "안정화",
+      "stageMsg": "최근 다시 언급되지만 확산은 제한적",
       "label": "지금 도전해도 됨",
       "labelCls": "good",
       "title": "아우라 파밍 (Aura Farming)",
@@ -2900,6 +2900,10 @@ window.HANGEUT_DATA = {
         [
           "Slangify 2026 가이드",
           "https://slangify.me/blog/7-ways-2026-streaming-slang-is-rewiring-your-brain-ko"
+        ],
+        [
+          "샐러던트리포트(2026-11-30)",
+          "https://www.saladentreport.co.kr/news/articleView.html?idxno=3765"
         ]
       ],
       "tags": [
@@ -11293,10 +11297,10 @@ window.HANGEUT_DATA = {
       "cat": "AI 프롬프트",
       "coverCat": "cat-ai",
       "collectedAt": "2026-08-09",
-      "analyzedAt": "2026-08-09",
+      "analyzedAt": "2026-12-04",
       "buzz": "화제성 중간",
-      "stage": "상승",
-      "stageMsg": "새로운 시각적 재미",
+      "stage": "안정화",
+      "stageMsg": "최근 영상은 있지만 새 확산은 제한적",
       "label": "지금 써도 됨",
       "labelCls": "good",
       "title": "소인국 요리사처럼, 미니어처 쿠킹 프롬프트",
@@ -11325,6 +11329,10 @@ window.HANGEUT_DATA = {
         [
           "Viral Miniature Cooking AI Video Creation Guide(유튜브)",
           "https://m.youtube.com/watch?v=PEggPcPGIxU"
+        ],
+        [
+          "YouTube Shorts(2026-11-24)",
+          "https://www.youtube.com/shorts/4BJ5CN1j-ds"
         ]
       ],
       "tags": [
