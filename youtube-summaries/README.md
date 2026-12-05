@@ -3,11 +3,14 @@
 채널 [AI Engineer](https://www.youtube.com/@aiDotEngineer) 의 새 영상을 Gemini 로 자동 요약한 모음입니다.
 생성: `backend/scripts/youtube-summarize.mjs` (GitHub Actions `youtube-summary` 크론).
 
-총 **549개**.
+총 **552개**.
 
 | 발행일 | 제목 |
 |---|---|
+| 2026-12-05 | [UPDATED: The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran](2026-12-05-jluFLznjXSo.md) |
 | 2026-12-04 | [Should This Merge? — Itamar Friedman, Qodo](2026-12-04-u97zh6Rx8to.md) |
+| 2026-12-04 | [Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory](2026-12-04-OU0iA4Xo3Xw.md) |
+| 2026-12-04 | [Fighting Slop — Ankit Jain, Aviator](2026-12-04-Hs6nyeN5-bw.md) |
 | 2026-12-03 | [Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM](2026-12-03-hUCn9ZnXujQ.md) |
 | 2026-12-03 | [From Filesystems to Databases — Joe Zein, Soal Labs](2026-12-03-EQHbmhPT4oY.md) |
 | 2026-12-03 | [What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs](2026-12-03-5cLSqc4i3WY.md) |
